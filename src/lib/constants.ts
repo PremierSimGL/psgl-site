@@ -7,7 +7,6 @@ import SiTiktok from "@icons-pack/svelte-simple-icons/icons/SiTiktok";
 import SiTwitch from "@icons-pack/svelte-simple-icons/icons/SiTwitch";
 import SiX from "@icons-pack/svelte-simple-icons/icons/SiX";
 import SiYoutube from "@icons-pack/svelte-simple-icons/icons/SiYoutube";
-import SimRacingSetup from "#lib/assets/psgl-x-simracingsetup-360.png";
 import { resolve } from "$app/paths";
 
 export const SITE_URL = "https://www.premiersimgl.com";
@@ -21,7 +20,7 @@ export const NAV_LINKS = [
 export const FOOTER_LINKS = [
     { name: "Terms", href: resolve("/page/[slug]", { slug: "terms" }) },
     { name: "Privacy", href: resolve("/page/[slug]", { slug: "privacy" }) },
-    { name: "Source", href: "https://github.com/Three-Socks/psgl-site/", external: true },
+    { name: "Source", href: "https://github.com/PremierSimGL/psgl-site", external: true },
     { name: "Deploys by Vercel", href: "https://vercel.com", external: true }
 ];
 
@@ -53,23 +52,6 @@ export const LEAGUE_METADATA = {
     }
 };
 
-export const PARTNERS: Affiliate[] = [
-    {
-        name: "SimRacing Setups",
-        partner: true,
-        logoPath: SimRacingSetup,
-        description: "Unlock Our Pro Fl 25 Car Setups & Strategies.\nSetups Created by PSGL drivers & Engineers.",
-        link: "https://simracingsetup.com/product/f1/f1-25-setup-bundle/?ref=psgl",
-        code: "PSGL",
-        discount: "5% OFF"
-    },
-];
+export const PARTNERS: Affiliate[] = [];
 
-export const AFFILIATE_LINKS: Affiliate[] = [
-    {
-        name: "GT Omega",
-        link: "https://www.gtomega.co.uk/?rfsn=6685710.a59c6dc&utm_source=refersion&utm_medium=PSGL",
-        code: "PSGL",
-        discount: "5% OFF"
-    }
-];
+export const AFFILIATE_LINKS: Affiliate[] = [];
